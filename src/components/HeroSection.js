@@ -4,7 +4,7 @@ import { Leaf, Target, Scale, Zap } from 'lucide-react';
 
 export default function HeroSection() {
   return (
-    <section id="journey" className="min-h-screen relative overflow-hidden bg-gradient-to-b from-[#FAF8F3] to-white pt-12">
+    <section id="journey" className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F3] to-white pt-12 pb-[7vw]">
       {/* Decorative elements */}
       <div className="absolute top-20 right-10 w-72 h-72 bg-[#A4B494]/10 rounded-full blur-3xl"></div>
       <div className="absolute bottom-20 left-10 w-96 h-96 bg-[#3A6B35]/5 rounded-full blur-3xl"></div>

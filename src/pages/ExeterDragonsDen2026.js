@@ -95,7 +95,7 @@ export default function ExeterDragonsDen2026() {
           </p>
 
           <p className="text-justify">
-            A big thank you to Prof. Alex Janes and Ms Claire Harmer for inviting me, and to all the students who pitched. I really enjoyed it.
+            A big thank you to Prof. Alex Janes and Ms Claire Harmer for inviting me, and to all the students who pitched.
           </p>
 
         </div>

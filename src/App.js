@@ -19,6 +19,7 @@ import NagpurYoga from './pages/NagpurYoga';
 import Blog from './pages/Blog';
 import ChiaConference2026 from './pages/ChiaConference2026';
 import CislCanopy2026 from './pages/CislCanopy2026';
+import ExeterDragonsDen2026 from './pages/ExeterDragonsDen2026';
 import MyResearch from './pages/MyResearch';
 import SocialTippingPoints from './pages/SocialTippingPoints';
 import WhereTheAnalogyBreaks from './pages/WhereTheAnalogyBreaks';
@@ -47,6 +48,7 @@ function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/chia-annual-conference-2026" element={<ChiaConference2026 />} />
         <Route path="/blog/cisl-canopy-2026" element={<CislCanopy2026 />} />
+        <Route path="/blog/exeter-dragons-den-2026" element={<ExeterDragonsDen2026 />} />
         <Route path="/blog/stop-typing-next-concept-modeling" element={<NextConceptModeling />} />
       </Routes>
     </Router>

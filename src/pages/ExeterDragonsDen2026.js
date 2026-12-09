@@ -107,6 +107,11 @@ export default function ExeterDragonsDen2026() {
             One highlight was judging alongside Prof. Alex Janes, who brings more than 20 years of senior business experience to his teaching. He has written textbooks on strategy and marketing. Sitting next to him and hearing how he assessed each pitch was a real privilege. He brought together strategy, market fit and the realities of running a business. Judging turned out to be as much a learning experience for me as it was feedback for the students.
           </p>
 
+          <h2 className="text-2xl font-bold text-[#2D5016] pt-4">Gratitude to Exeter</h2>
+          <p className="text-justify">
+            Graduating from the University of Exeter was a turning point in my life, and I remain truly thankful for all it has given me. The lessons I learned, the inspiring professors I was blessed to learn from and the opportunities it opened up have stayed with me ever since. I will always feel indebted to this institution, and my gratitude towards it is something I will carry for a lifetime. It felt special to return and contribute to the same community that once helped shape me. Exeter continues to be a place that inspires both its students and its alumni.
+          </p>
+
           <p className="text-justify">
             A big thank you to Prof. Alex Janes and Ms Claire Harmer for inviting me, and to all the students who pitched. I really enjoyed it and would happily do it again.
           </p>

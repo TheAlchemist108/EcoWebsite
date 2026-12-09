@@ -78,36 +78,18 @@ export default function ExeterDragonsDen2026() {
             I completed my master's in Business Analytics at Exeter in 2021. Walking back onto campus brought back a lot of memories: late nights on assignments, group projects, and the moment data and AI first clicked for me as a career path. Sitting on the other side of the table and judging the next generation's ideas felt like coming full circle.
           </p>
 
-          <h2 className="text-2xl font-bold text-[#2D5016] pt-4">The Students Raised the Bar</h2>
           <p className="text-justify">
-            They came with strong ideas for real problems, ranging from the healthcare industry and the retail industry to the struggles university students face in their early days on campus, and many more. AI ran right through their solutions, and several teams showed a fully functional, integrated MVP, which was very impressive at this stage. When the panel asked questions, they answered quickly and confidently. It was great to see.
+            The students raised the bar. They came with strong ideas for real problems, ranging from the healthcare industry and the retail industry to the struggles university students face in their early days on campus, and many more. AI ran right through their solutions, and several teams showed a fully functional, integrated MVP, which was very impressive at this stage. When the panel asked questions, they answered quickly and confidently. It was great to see.
           </p>
 
-          <h2 className="text-2xl font-bold text-[#2D5016] pt-4">What Stayed With Me</h2>
           <p className="text-justify">
-            Listening to the pitches, a few things stayed with me:
+            Listening to the pitches, a few things stayed with me. The ideas that connected most began with a real problem people face and then showed how AI could help. I also enjoyed hearing teams talk about their data, where it comes from and how they'd look after it. And the teams that touched on ethics and building trust with users made their ideas feel even more ready for the real world.
           </p>
-          <ul className="space-y-4 pl-2">
-            <li className="flex gap-3">
-              <span className="mt-2.5 w-2 h-2 bg-[#3A6B35] rounded-full flex-shrink-0"></span>
-              <span>The ideas that connected most began with a real problem people face and then showed how AI could help.</span>
-            </li>
-            <li className="flex gap-3">
-              <span className="mt-2.5 w-2 h-2 bg-[#3A6B35] rounded-full flex-shrink-0"></span>
-              <span>I enjoyed hearing teams talk about their data, where it comes from and how they'd look after it.</span>
-            </li>
-            <li className="flex gap-3">
-              <span className="mt-2.5 w-2 h-2 bg-[#3A6B35] rounded-full flex-shrink-0"></span>
-              <span>The teams that touched on ethics and building trust with users made their ideas feel even more ready for the real world.</span>
-            </li>
-          </ul>
 
-          <h2 className="text-2xl font-bold text-[#2D5016] pt-4">Judging Alongside Prof. Alex Janes</h2>
           <p className="text-justify">
             One highlight was judging alongside Prof. Alex Janes, who brings more than 20 years of senior business experience to his teaching. He has written textbooks on strategy and marketing. Sitting next to him and hearing how he assessed each pitch was a real privilege. He brought together strategy, market fit and the realities of running a business. Judging turned out to be as much a learning experience for me as it was feedback for the students.
           </p>
 
-          <h2 className="text-2xl font-bold text-[#2D5016] pt-4">Gratitude to Exeter</h2>
           <p className="text-justify">
             Graduating from the University of Exeter was a turning point in my life, and I remain truly thankful for all it has given me. The lessons I learned, the inspiring professors I was blessed to learn from and the opportunities it opened up have stayed with me ever since. I will always feel indebted to this institution, and my gratitude towards it is something I will carry for a lifetime. It felt special to return and contribute to the same community that once helped shape me. Exeter continues to be a place that inspires both its students and its alumni.
           </p>

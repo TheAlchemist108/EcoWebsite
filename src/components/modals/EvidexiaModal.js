@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
-import { Brain, ChevronDown, ChevronUp, Check, Target, TrendingUp, BarChart3, Shield, Zap } from 'lucide-react';
+import { Brain, ChevronDown, ChevronUp, Check, Target, TrendingUp, BarChart3, Shield, Zap, ExternalLink } from 'lucide-react';
+
+const EVIDEXIA_URL = 'https://evidexia-insight.vercel.app/';
 
 export default function EvidexiaModal({ onClose }) {
     const [openSections, setOpenSections] = useState({
@@ -37,6 +39,23 @@ export default function EvidexiaModal({ onClose }) {
                         Built on principles of privacy, accessibility, and regulatory excellence, Evidexia transforms what typically takes <strong className="text-blue-700">weeks of manual work into minutes</strong> with complete evidence citations and audit trails.
                     </p>
                 </div>
+            </div>
+
+            {/* Live app */}
+            <div className="mb-10 flex flex-col sm:flex-row sm:items-center gap-4 bg-white rounded-2xl p-6 shadow-lg border-2 border-blue-200">
+                <div className="flex-1">
+                    <p className="text-lg font-semibold text-gray-900">Try Evidexia live</p>
+                    <p className="text-gray-600">Upload a sustainability report and see the extracted ESRS/CSRD metrics and KPIs.</p>
+                </div>
+                <a
+                    href={EVIDEXIA_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-semibold rounded-xl shadow-md hover:shadow-xl hover:from-blue-700 hover:to-indigo-700 transition-all"
+                >
+                    Launch Evidexia
+                    <ExternalLink className="w-5 h-5" />
+                </a>
             </div>
 
             {/* Key Stats */}

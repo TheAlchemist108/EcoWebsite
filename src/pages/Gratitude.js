@@ -1,124 +1,73 @@
 import React from 'react';
-import { ArrowLeft, Heart } from 'lucide-react';
+import { ArrowLeft, Leaf } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '../utils';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 
-// Add a person's name to the relevant group's `names` list and it appears on the page.
-const GROUPS = [
-  {
-    title: 'My parents',
-    names: [],
-    text: ['Thank you for every sacrifice, for your patience and for always believing in me.'],
-  },
-  {
-    title: 'My family',
-    names: [],
-    text: ['To my sister, grandmother, aunt and brother: thank you for standing beside me all the way.'],
-  },
-  {
-    title: 'My teachers in India',
-    names: [],
-    text: ['Thank you for my first lessons, my curiosity and my confidence.'],
-  },
-  {
-    title: 'My professors in India',
-    names: [],
-    text: ['Thank you for your guidance and for the strong foundation you gave me.'],
-  },
-  {
-    title: 'My professors in the UK',
-    names: ['Prof. Alex Janes', 'Ms Claire Harmer'],
-    text: ['Thank you for your teaching, your time and the opportunities that followed.'],
-  },
-  {
-    title: 'My mentors',
-    names: ['Mr. Vivek Phadke'],
-    text: ['Thank you for your advice, your experience and for trusting me.'],
-  },
-  {
-    title: 'My communities in London',
-    names: [],
-    text: ['Thank you for welcoming me, for the conversations and for helping London feel like home.'],
-  },
-  {
-    title: 'My friends',
-    names: [],
-    text: ['Thank you for the late nights, the laughter and for being there through it all.'],
-  },
-];
-
-function NameChips({ names }) {
-  if (!names.length) return null;
-  return (
-    <div className="flex flex-wrap gap-2 mt-5">
-      {names.map((name) => (
-        <span key={name} className="px-4 py-1.5 bg-[#3A6B35]/10 text-[#2D5016] rounded-full text-sm font-semibold">
-          {name}
-        </span>
-      ))}
-    </div>
-  );
-}
+const SERIF = 'Georgia, "Times New Roman", serif';
 
 export default function Gratitude() {
   useDocumentTitle('Gratitude | Kaustubh Ramekar');
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#FAF8F3] to-white">
-      {/* Hero Section */}
-      <div className="relative pt-24 pb-16 overflow-hidden">
-        <div className="absolute top-20 right-10 w-72 h-72 bg-[#A4B494]/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 left-10 w-96 h-96 bg-[#3A6B35]/5 rounded-full blur-3xl"></div>
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
-          <Link
-            to={createPageUrl('Home')}
-            className="inline-flex items-center gap-2 text-[#3A6B35] hover:text-[#2D5016] mb-8 transition-colors"
-          >
-            <ArrowLeft className="w-5 h-5" />
-            <span className="font-medium">Back to Home</span>
-          </Link>
-          <div className="text-center max-w-3xl mx-auto">
-            <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[#3A6B35] to-[#2D5016] rounded-2xl mb-8 shadow-lg">
-              <Heart className="w-10 h-10 text-white" />
-            </div>
-            <h1 className="text-5xl lg:text-6xl font-bold text-[#2C2C2C] mb-6 leading-tight">
-              My <span className="text-[#3A6B35]">Gratitude</span>
-            </h1>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              No one reaches this far alone. This page is my thank you to the people who guided, taught and supported me along the way.
+    <div className="relative min-h-screen overflow-hidden bg-gradient-to-b from-[#FAF8F3] via-[#F4F1E8] to-[#FAF8F3]">
+      <div className="pointer-events-none absolute -top-24 -right-24 h-96 w-96 rounded-full bg-[#A4B494]/20 blur-3xl"></div>
+      <div className="pointer-events-none absolute top-1/2 -left-32 h-96 w-96 rounded-full bg-[#3A6B35]/10 blur-3xl"></div>
+
+      <div className="relative z-10 mx-auto max-w-3xl px-6 pt-24 pb-24 lg:px-8">
+        <Link
+          to={createPageUrl('Home')}
+          className="mb-12 inline-flex items-center gap-2 text-[#3A6B35] transition-colors hover:text-[#2D5016]"
+        >
+          <ArrowLeft className="h-5 w-5" />
+          <span className="font-medium">Back to Home</span>
+        </Link>
+
+        {/* Heading */}
+        <header className="mb-12 text-center">
+          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.35em] text-[#3A6B35]">With thanks</p>
+          <h1 className="text-5xl text-[#2C2C2C] lg:text-7xl" style={{ fontFamily: SERIF }}>
+            Gratitude
+          </h1>
+          <div className="mx-auto mt-8 flex items-center justify-center gap-4 text-[#3A6B35]">
+            <span className="h-px w-16 bg-[#3A6B35]/40"></span>
+            <Leaf className="h-5 w-5" />
+            <span className="h-px w-16 bg-[#3A6B35]/40"></span>
+          </div>
+        </header>
+
+        {/* Letter */}
+        <article
+          className="rounded-3xl border border-[#A4B494]/40 bg-white/90 p-8 shadow-xl sm:p-12 lg:p-16"
+          style={{ fontFamily: SERIF }}
+        >
+          <p className="mb-8 text-center text-2xl italic leading-relaxed text-[#2D5016] sm:text-3xl">
+            No one arrives anywhere alone, and I am no exception.
+          </p>
+
+          <div className="space-y-7 text-lg leading-9 text-gray-700 sm:text-xl sm:leading-10">
+            <p className="first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:text-6xl first-letter:font-bold first-letter:leading-none first-letter:text-[#3A6B35]">
+              I am deeply grateful to my parents and my family, whose sacrifices, patience and quiet faith have given me every opportunity I have had. To my teachers and professors, in India and in the United Kingdom, thank you for your guidance, your time and the standards you set for me; much of what I know began in your classrooms. To my mentors, thank you for your honest advice and for trusting me with real responsibility.
+            </p>
+            <p>
+              I am thankful, too, for my partners and collaborators, and for the communities in London that welcomed me, challenged me and made a new city feel like home. To my friends, thank you for the laughter, the late nights and the steady encouragement on difficult days.
+            </p>
+            <p>
+              Whatever I have achieved belongs, in large part, to all of you. I carry your kindness with me, and I hope to pass it on.
             </p>
           </div>
-        </div>
-      </div>
 
-      {/* Groups */}
-      <div className="max-w-4xl mx-auto px-6 lg:px-8 pb-24 space-y-8">
-        <div className="grid md:grid-cols-2 gap-6">
-        {GROUPS.map((group) => (
-          <section key={group.title} className="bg-white rounded-2xl shadow-lg p-6 lg:p-8">
-            <h2 className="text-xl font-bold text-[#2D5016] mb-3">{group.title}</h2>
-            {group.text.map((paragraph) => (
-              <p key={paragraph} className="text-gray-700 leading-relaxed">
-                {paragraph}
-              </p>
-            ))}
-            <NameChips names={group.names} />
-          </section>
-        ))}
-        </div>
-
-        <section className="bg-gradient-to-br from-[#3A6B35] to-[#2D5016] rounded-2xl shadow-lg p-8 lg:p-10 text-white">
-          <p className="text-lg leading-relaxed text-justify">
-            To everyone named here, and to the many who are not: thank you. I am grateful to you all.
-          </p>
-        </section>
+          <div className="mt-12 flex items-center justify-end gap-4">
+            <span className="h-px w-16 bg-[#3A6B35]/40"></span>
+            <p className="text-2xl italic text-[#2D5016]">Kaustubh Ramekar</p>
+          </div>
+        </article>
 
         <Link
           to={createPageUrl('Home')}
-          className="inline-flex items-center gap-2 text-[#3A6B35] hover:text-[#2D5016] mt-4 font-medium transition-colors"
+          className="mt-12 inline-flex items-center gap-2 font-medium text-[#3A6B35] transition-colors hover:text-[#2D5016]"
         >
-          <ArrowLeft className="w-5 h-5" />
+          <ArrowLeft className="h-5 w-5" />
           Back to Home
         </Link>
       </div>

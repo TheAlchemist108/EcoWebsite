@@ -54,14 +54,14 @@ export default function Navigation() {
 
   const navItems = [
     { id: 'journey', label: 'Welcome', type: 'scroll' },
-    { id: 'gratitude', label: 'Gratitude', type: 'link' },
     { id: 'myquest', label: 'My Quest', type: 'link' },
     { id: 'myresearch', label: 'My Research', type: 'link' },
     { id: 'treasure', label: 'Treasure', type: 'link' },
     { id: 'projects', label: 'Projects', type: 'scroll' },
     { id: 'voluntary-work', label: 'PSR', type: 'link' },
     { id: 'blog', label: 'Blog', type: 'link' },
-    { id: 'linkedin', label: 'LinkedIn', type: 'external', url: 'https://www.linkedin.com/in/kr28' }
+    { id: 'linkedin', label: 'LinkedIn', type: 'external', url: 'https://www.linkedin.com/in/kr28' },
+    { id: 'gratitude', label: 'Gratitude', type: 'link' }
   ];
 
   return (

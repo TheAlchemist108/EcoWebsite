@@ -9,51 +9,42 @@ const GROUPS = [
   {
     title: 'My parents',
     names: [],
-    text: [
-      'My mother and father worked in a school in Kondhali, and when we moved to Nagpur for our studies they chose to travel 50 kilometres every day for work so that my sister and I could have a better education. Everything I have done since began with that sacrifice. Thank you for your patience, your trust and your quiet support at every step.',
-    ],
+    text: ['Thank you for every sacrifice, for your patience and for always believing in me.'],
   },
   {
     title: 'My family',
     names: [],
-    text: [
-      'To my elder sister, my grandmother, my aunt and my younger brother: thank you for standing behind me, for coming to cheer me on, and for believing in me long before I had anything to show. Whatever I have become, I became it with all of you beside me.',
-    ],
+    text: ['To my sister, grandmother, aunt and brother: thank you for standing beside me all the way.'],
   },
   {
     title: 'My teachers in India',
     names: [],
-    text: [
-      'My school teachers gave me my first lessons, and also my curiosity and my confidence. They noticed ideas I was shy about, encouraged me to take them to the exhibition stage, and taught me that it is fine not to know an answer as long as I keep asking. I am grateful for every hour of their care.',
-    ],
+    text: ['Thank you for my first lessons, my curiosity and my confidence.'],
   },
   {
     title: 'My professors in India',
     names: [],
-    text: [
-      'My professors taught me to think carefully, to question what I read and to work with discipline. Their guidance gave me the foundation that everything else was built on, and I carry it with me in my work today.',
-    ],
+    text: ['Thank you for your guidance and for the strong foundation you gave me.'],
   },
   {
     title: 'My professors in the UK',
     names: ['Prof. Alex Janes', 'Ms Claire Harmer'],
-    text: [
-      'At the University of Exeter I learned from professors who opened up data and AI for me as a career and taught me to ask honest, careful questions. I am thankful for the lessons, for their time and for the opportunities that followed. Most recently, Prof. Alex Janes and Ms Claire Harmer welcomed me back to judge the students’ pitches, which meant a great deal to me.',
-    ],
+    text: ['Thank you for your teaching, your time and the opportunities that followed.'],
   },
   {
     title: 'My mentors',
     names: ['Mr. Vivek Phadke'],
-    text: [
-      'Mentors have given me their time, their experience and their honest advice, often when I needed it most. Some taught me how to turn an idea into something that works in the real world, and others simply told me to keep going. Thank you for guiding me and for trusting me with real work.',
-    ],
+    text: ['Thank you for your advice, your experience and for trusting me.'],
+  },
+  {
+    title: 'My communities in London',
+    names: [],
+    text: ['Thank you for welcoming me, for the conversations and for helping London feel like home.'],
   },
   {
     title: 'My friends',
     names: [],
-    text: [
-      'To my friends, who stayed up late with me, shared the hard days and celebrated the small wins: thank you. This journey would have been far lonelier and far less fun without you.',
-    ],
+    text: ['Thank you for the late nights, the laughter and for being there through it all.'],
   },
 ];
 
@@ -103,21 +94,23 @@ export default function Gratitude() {
 
       {/* Groups */}
       <div className="max-w-4xl mx-auto px-6 lg:px-8 pb-24 space-y-8">
+        <div className="grid md:grid-cols-2 gap-6">
         {GROUPS.map((group) => (
-          <section key={group.title} className="bg-white rounded-2xl shadow-lg p-8 lg:p-10">
-            <h2 className="text-2xl font-bold text-[#2D5016] mb-4">{group.title}</h2>
+          <section key={group.title} className="bg-white rounded-2xl shadow-lg p-6 lg:p-8">
+            <h2 className="text-xl font-bold text-[#2D5016] mb-3">{group.title}</h2>
             {group.text.map((paragraph) => (
-              <p key={paragraph} className="text-lg text-gray-700 leading-relaxed text-justify">
+              <p key={paragraph} className="text-gray-700 leading-relaxed">
                 {paragraph}
               </p>
             ))}
             <NameChips names={group.names} />
           </section>
         ))}
+        </div>
 
         <section className="bg-gradient-to-br from-[#3A6B35] to-[#2D5016] rounded-2xl shadow-lg p-8 lg:p-10 text-white">
           <p className="text-lg leading-relaxed text-justify">
-            To everyone named here, and to the many who are not: thank you. I am grateful for your guidance, your kindness and the faith you placed in me. I hope my work makes you proud, and that I can pass on to others what you gave to me.
+            To everyone named here, and to the many who are not: thank you. I am grateful to you all.
           </p>
         </section>
 

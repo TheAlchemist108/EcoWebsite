@@ -22,6 +22,7 @@ import CislCanopy2026 from './pages/CislCanopy2026';
 import ExeterDragonsDen2026 from './pages/ExeterDragonsDen2026';
 import InferenceEngineeringBook from './pages/InferenceEngineeringBook';
 import MyResearch from './pages/MyResearch';
+import Gratitude from './pages/Gratitude';
 import SocialTippingPoints from './pages/SocialTippingPoints';
 import WhereTheAnalogyBreaks from './pages/WhereTheAnalogyBreaks';
 
@@ -30,6 +31,7 @@ function App() {
     <Router>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/gratitude" element={<Gratitude />} />
         <Route path="/my-quest" element={<MyQuest />} />
         <Route path="/my-research" element={<MyResearch />} />
         <Route path="/my-research/social-tipping-points" element={<SocialTippingPoints />} />

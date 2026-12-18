@@ -7,6 +7,7 @@ export const createPageUrl = (pageName) => {
     'Treasure': '/treasure',
     'VoluntaryWork': '/voluntary-work',
     'Blog': '/blog',
+    'Gratitude': '/gratitude',
   };
   return pageMap[pageName] || '/';
 };

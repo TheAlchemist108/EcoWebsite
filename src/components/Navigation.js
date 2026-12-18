@@ -54,6 +54,7 @@ export default function Navigation() {
 
   const navItems = [
     { id: 'journey', label: 'Welcome', type: 'scroll' },
+    { id: 'gratitude', label: 'Gratitude', type: 'link' },
     { id: 'myquest', label: 'My Quest', type: 'link' },
     { id: 'myresearch', label: 'My Research', type: 'link' },
     { id: 'treasure', label: 'Treasure', type: 'link' },
@@ -90,6 +91,7 @@ export default function Navigation() {
                 <Link
                   key={item.id}
                   to={createPageUrl(
+                    item.id === 'gratitude' ? 'Gratitude' :
                     item.id === 'myquest' ? 'MyQuest' :
                       item.id === 'myresearch' ? 'MyResearch' :
                         item.id === 'voluntary-work' ? 'VoluntaryWork' :
